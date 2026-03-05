@@ -1,0 +1,25 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Next.js
+app/.next/
+app/out/
+app/next-env.d.ts
+app/*.tsbuildinfo
+
+# Docker
+docker-compose.override.yml
+
+# macOS
+.DS_Store
+
+# Grafana data
+grafana/data/
+
+.next/
